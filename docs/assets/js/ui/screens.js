@@ -25,7 +25,7 @@
   function page(active, ...kids) { return h('div', { class: 'page' }, nav(active), h('main', { class: 'wrap' }, kids), footer()); }
   function footer() {
     return h('footer', { class: 'foot' }, h('span', null, 'M&A War Room. A free teaching game: fictional companies, real lessons. Runs entirely in your browser.'),
-      h('span', null, h('a', { href: '#/credits' }, 'Photo credits'), ' · ', h('a', { href: 'https://github.com/Nnd1106/mna-war-room', target: '_blank', rel: 'noopener' }, 'Source'), ' · Built by ', h('a', { href: 'https://nnd1106.github.io/', target: '_blank', rel: 'noopener' }, 'Niranjan Desai')));
+      h('span', null, h('a', { href: '#/credits' }, 'Photo credits'), ' · ', h('a', { href: 'https://github.com/Nnd1106/mna-war-room', target: '_blank', rel: 'noopener' }, 'Source'), ' · Built by ', h('a', { href: '/', target: '_blank', rel: 'noopener' }, 'Niranjan Desai')));
   }
   const diff = (n) => h('span', { class: 'diff', title: 'Difficulty ' + n + ' of 3' }, [1, 2, 3].map((i) => h('i', { class: i <= n ? 'on' : '' })));
 
@@ -37,7 +37,7 @@
         h('div', { class: 'hero-in' },
           h('div', { class: 'kicker gold' }, 'A strategy game about mergers and acquisitions'),
           h('h1', null, 'M&A War Room'),
-          h('p', { class: 'hero-sub' }, 'Nine deals. Nine seats at the table. Buy a founder\'s brand, win an auction without overpaying, lay siege to a board, defend your own, borrow to buy, merge with an equal, cross a border, face an activist, and bid for a company in ruins.'),
+          h('p', { class: 'hero-sub' }, 'Take a seat at the negotiating table. Start with a founder selling a food brand, or pick one of nine cases. Decide what to offer, when to push back and when to walk away.'),
           h('div', { class: 'actions' }, h('a', { class: 'btn primary big', href: '#/hub' }, 'Open the deal files'), h('a', { class: 'btn ghost big', href: '#/file/firefly' }, 'Start with File 1')),
           h('div', { class: 'hero-facts' }, h('span', null, h('b', null, '9'), ' deal files'), h('span', null, h('b', null, '10'), ' game mechanics'), h('span', null, h('b', null, String(Object.keys(WR.data.concepts).length)), ' concepts to unlock'), h('span', null, h('b', null, String(WR.data.library.length)), ' real deals in the library')))),
       h('section', { class: 'wrap pitch' },

@@ -1,0 +1,16 @@
+@import url('fonts.css');
+:root{--sans:'DM Sans',sans-serif;--serif:'Source Serif',serif;--dim:#a5b4c0;--muted:#becad3;--gold:#ffc371;--panel:#17272a;--panel2:#203336;--bg:#102023;--line:#405453}
+.library-link{display:block;background:#193f38;color:#fff;padding:10px 24px;font:600 14px 'DM Sans',sans-serif}
+body{font-variant-numeric:tabular-nums}body :focus-visible{outline:3px solid #ffe697;outline-offset:3px}
+@media(max-width:620px){.btn{min-height:42px}.card{min-width:0;overflow-wrap:anywhere}body table{font-size:14px}}
+.file-card.next{border:2px solid var(--gold)}
+.file-card .file-body{padding:20px}
+.file-body h3{font-size:1.44rem;line-height:1.25}
+.file-body p,.strip-card span,.stage-intro{font-size:1rem;line-height:1.58}
+.file-type,.tick-tag,.file-no{font-size:.8rem;letter-spacing:.04em}
+.hero-sub{max-width:40em;line-height:1.55;color:#fff}
+.hero-facts span{background:#091919ba;padding:6px 10px;border-radius:5px}
+.hero-facts{gap:8px}
+.btn.primary{font-weight:750}
+@media(max-width:560px){.hero-in{padding:46px 0 26px}.hero-facts{display:grid;grid-template-columns:1fr 1fr}.hero-facts span{font-size:.85rem}.hero-sub{font-size:1rem}.file-card .file-body{padding:16px}}
+@media print{.library-link{display:none}}
